@@ -6,6 +6,10 @@ All notable changes to this integration are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.5.4] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [1.5.3] - 2026-11-16
 
 - Maintenance release, no functional change.
@@ -125,7 +129,8 @@ First public release.
 
 - Peak power typed in Wp so the Gladys form accepts it
 
-[Unreleased]: https://github.com/prohand/gladys-forecastsolar/compare/v1.5.3...HEAD
+[Unreleased]: https://github.com/prohand/gladys-forecastsolar/compare/v1.5.4...HEAD
+[1.5.4]: https://github.com/prohand/gladys-forecastsolar/compare/v1.5.3...v1.5.4
 [1.5.3]: https://github.com/prohand/gladys-forecastsolar/compare/v1.5.2...v1.5.3
 [1.5.2]: https://github.com/prohand/gladys-forecastsolar/compare/v1.5.1...v1.5.2
 [1.5.1]: https://github.com/prohand/gladys-forecastsolar/compare/v1.5.0...v1.5.1
