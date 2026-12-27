@@ -6,6 +6,8 @@
 // so "power now" follows the sun between two downloads.
 // -----------------------------------------------------------------------------
 
+import { dateFormatter } from './dateFormatter.js';
+
 /**
  * Sorted [timestampMs, value] points from a `{ "<ISO date>": value }` object.
  */
@@ -46,7 +48,7 @@ export function interpolate(points, time, { before = 0, after = 0 } = {}) {
  */
 export function dayKey(date, timeZone) {
   // The en-CA locale formats dates as YYYY-MM-DD.
-  return new Intl.DateTimeFormat('en-CA', {
+  return dateFormatter('en-CA', {
     timeZone,
     year: 'numeric',
     month: '2-digit',
@@ -202,7 +204,7 @@ export function bestWindow(forecast, { from, to, durationMs, stepMs = 15 * 60 * 
 
 /** "HH:MM" in the timezone of the plane. */
 export function formatTime(time, timeZone) {
-  return new Intl.DateTimeFormat('en-GB', {
+  return dateFormatter('en-GB', {
     timeZone,
     hour: '2-digit',
     minute: '2-digit',
